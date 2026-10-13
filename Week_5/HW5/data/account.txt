@@ -1,7 +1,13 @@
 # account.txt for HW5 - Bai 1
-admin  admin123  1
-alice  alicepw   1
-bob    bob2024   1
-carol  carolpw   1
-demo   demopw    1
-locked lockedpw  0
+# Format: userid  password  status(1=active, 0=locked)
+#
+# Test accounts for HoangKimVinh 20235876
+#
+# Normal accounts (status=1):
+hoang    kimvinh     1
+vinh     20235876    1
+kim      kim2024     0
+test     testpass    1
+
+# Pre-locked account (status=0):
+kimvinh  hvpass      0

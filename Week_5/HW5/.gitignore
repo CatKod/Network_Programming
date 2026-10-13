@@ -3,6 +3,11 @@ build/*.o
 build/*.d
 logs/*.log
 logs/*.txt
+logs/*.err
+logs/*.out
 server_storage/*
 !server_storage/.gitkeep
 data/*_received.bin
+data/*_downloaded.*
+data/file*.bin
+data/hello_download*.txt

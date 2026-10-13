@@ -121,16 +121,25 @@ Mã lỗi (`ERR <code>`):
 
 ```
 # account.txt for HW5 - Bai 1
-# Format: UserID Password Status
-#   Status 0 = locked
-#   Status 1 = active
-admin  admin123  1
-alice  alicepw   1
-bob    bob2024   1
-carol  carolpw   1
-demo   demopw    1
-locked lockedpw  0
+# Format: userid  password  status
+#   status 0 = locked
+#   status 1 = active
+hoang    kimvinh     1
+vinh     20235876    1
+kim      kim2024     1
+test     testpass    1
+kimvinh  hvpass      0   # pre-locked
 ```
+
+Tài khoản mặc định phục vụ test cho MSSV **20235876**:
+
+| User     | Password     | Status | Mục đích test                          |
+| -------- | ------------ | ------ | -------------------------------------- |
+| `hoang`  | `kimvinh`    | active | login đúng                             |
+| `vinh`   | `20235876`   | active | login sai mật khẩu (ERR 13)            |
+| `kim`    | `kim2024`    | active | bị khóa sau 3 lần nhập sai             |
+| `test`   | `testpass`   | active | dùng cho probe / lệnh khác             |
+| `kimvinh`| `hvpass`     | locked | account bị khóa sẵn                    |
 
 ### 3.4 Chạy thử thủ công
 
@@ -144,13 +153,13 @@ Mở 2 terminal:
 **Terminal 2 — client**
 ```powershell
 .\bin\client_b1.exe 127.0.0.1 5500
-LOGIN alice alicepw
+LOGIN hoang kimvinh
 LOGOUT
 QUIT
 ```
 
-Mở thêm terminal 3, kết nối lần 2 với cùng `alice alicepw` → thành công (vì
-cho phép nhiều cửa sổ). Trên cùng terminal 2, gõ `LOGIN alice alicepw` lần
+Mở thêm terminal 3, kết nối lần 2 với cùng `hoang kimvinh` → thành công (vì
+cho phép nhiều cửa sổ). Trên cùng terminal 2, gõ `LOGIN hoang kimvinh` lần
 nữa → server trả `ERR 11`.
 
 ### 3.5 Chạy test tự động
@@ -166,24 +175,24 @@ powershell -ExecutionPolicy Bypass -File .\hw5_test.ps1
 Script chạy 9 kịch bản:
 
 ```
-PASS: alice login ok
+PASS: hoang login ok
 PASS: wrong password -> ERR 13
 PASS: second login on same conn refused
-PASS: second window for alice also OK
-PASS: alice-w1 logout -> BYE
+PASS: second window for hoang also OK
+PASS: hoang-w1 logout -> BYE
 PASS: logout without login -> ERR 10
-PASS: carol locked after 3 fails
+PASS: kim locked after 3 fails
 PASS: unknown user -> ERR 12
 PASS: pre-locked account -> LOCKED
 Summary: PASS=9 FAIL=0
 ```
 
-Sau khi test, nếu `carol` bị khoá, khôi phục bằng cách sửa tay
+Sau khi test, nếu `kim` bị khoá, khôi phục bằng cách sửa tay
 `data/account.txt` (đổi `0` cuối dòng thành `1`) hoặc dùng:
 
 ```powershell
 (Get-Content data\account.txt) `
-  -replace '^carol\s+carolpw\s+0', 'carol  carolpw   1' `
+  -replace '^kim\s+kim2024\s+0', 'kim  kim2024  1' `
   | Set-Content data\account.txt
 ```
 
