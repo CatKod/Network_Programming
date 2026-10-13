@@ -1,0 +1,7 @@
+# account.txt for HW5 - Bai 1
+admin  admin123  1
+alice  alicepw   1
+bob    bob2024   1
+carol  carolpw   1
+demo   demopw    1
+locked lockedpw  0

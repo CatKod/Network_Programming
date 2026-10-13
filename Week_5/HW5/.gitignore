@@ -1,0 +1,8 @@
+bin/*.exe
+build/*.o
+build/*.d
+logs/*.log
+logs/*.txt
+server_storage/*
+!server_storage/.gitkeep
+data/*_received.bin
