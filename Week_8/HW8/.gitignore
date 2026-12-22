@@ -1,0 +1,18 @@
+# Build artifacts
+bin/
+build/
+server
+client
+server_b2
+client_b2
+*.o
+*.exe
+*.obj
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Editor
+.vscode/
+*.swp

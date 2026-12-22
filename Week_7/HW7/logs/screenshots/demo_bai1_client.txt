@@ -1,0 +1,13 @@
+Connected to 127.0.0.1:5907
+
+=== HW7 File Encryption/Decryption Client ===
+
+Select operation (ENCRYPT/DECRYPT): ENCRYPT
+Enter the Caesar cipher key (an integer): 3
+Enter the input file path: data\sample.txt
+File size: 86 bytes
+Sending the ENCRYPT request with key=3...
+Sending the file data...
+File data sent (86 bytes)
+Receiving the processed file...
+Success! The processed file was saved as: data\sample.txt.enc (86 bytes)

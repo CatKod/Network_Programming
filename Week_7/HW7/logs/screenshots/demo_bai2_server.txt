@@ -1,0 +1,18 @@
+[srv-b2] HW7 B2 login server on 0.0.0.0:5908 (select() mode)
+[srv-b2] 6 accounts loaded from data/account.txt
+[srv-b2] client #1 connected
+[srv-b2] LOGIN lockme : wrong password (1/3)
+[srv-b2] LOGIN lockme : wrong password (2/3)
+[srv-b2] LOGIN lockme : locked
+[srv-b2] QUIT from client #1
+[srv-b2] client #1 closed
+[srv-b2] client #2 connected
+[srv-b2] client #3 connected
+[srv-b2] LOGIN admin : OK (client #2)
+[srv-b2] LOGIN admin : OK (client #3)
+[srv-b2] LOGOUT admin
+[srv-b2] LOGOUT admin
+[srv-b2] QUIT from client #2
+[srv-b2] client #2 closed
+[srv-b2] QUIT from client #3
+[srv-b2] client #3 closed

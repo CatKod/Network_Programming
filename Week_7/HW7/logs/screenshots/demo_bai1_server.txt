@@ -1,0 +1,7 @@
+[srv] HW7 B1 encryption server on 0.0.0.0:5907 (poll() mode)
+[srv] shared storage directory: server_storage
+[srv] client #1 connected
+[srv] client #1 asks ENCRYPT with key=3
+[srv] client #1 uploaded 86 bytes -> server_storage/hw7_up_c1_p3356_n1.dat
+[srv] client #1 got the result (86 bytes)
+[srv] client #1 closed

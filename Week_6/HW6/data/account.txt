@@ -1,0 +1,4 @@
+admin admin123 1
+user1 password1 1
+user2 password2 1
+testuser testpass 1

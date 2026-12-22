@@ -1,0 +1,23 @@
+# Build artifacts
+bin/
+build/
+*.o
+*.exe
+*.obj
+
+# Temporary files of the server (deleted after each request)
+server_storage/*
+!server_storage/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Screenshots used in the report are kept
+!logs/screenshots/
+!logs/screenshots/*.png
+!logs/screenshots/*.txt
+
+# Editor
+.vscode/
+*.swp

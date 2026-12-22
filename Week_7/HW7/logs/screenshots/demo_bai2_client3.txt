@@ -1,0 +1,8 @@
+Connected to 127.0.0.1:5908
+Commands: LOGIN <userid> <password> | LOGOUT | QUIT
+One window holds one account at a time; the same account may
+be signed in from several windows at the same time.
+
+login> server> OK welcome admin
+hw7-b2> server> BYE admin
+login> 

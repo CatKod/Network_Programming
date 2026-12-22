@@ -1,0 +1,25 @@
+# Build artifacts
+bin/
+build/
+*.o
+*.exe
+*.obj
+
+# Server storage temp files
+server_storage/*
+!server_storage/.gitkeep
+
+# Runtime lock file for the account database (Bai 2)
+data/account.lock
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Screenshots used in the report are kept
+!logs/screenshots/
+!logs/screenshots/*.png
+
+# Editor
+.vscode/
+*.swp

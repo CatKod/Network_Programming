@@ -1,0 +1,35 @@
+============================================
+  HW7 Bai 1 Test - HoangKimVinh - 20235876
+============================================
+
+=== Test 1 : encrypt with key 3 ===
+PASS: the server answered with file data, not an error
+PASS: the result has the same length (3123 vs 3123)
+PASS: the content was transformed (3085 bytes differ)
+PASS: the first byte 'H' became 'K'
+PASS: the 'a' of 'abcdef' became 'd'
+
+=== Test 2 : decrypt with the same key gives the original ===
+PASS: no error on decrypt
+PASS: the round-trip is byte identical
+
+=== Test 3 : the server removed its temporary files ===
+PASS: no *.dat left in server_storage (0 found)
+
+=== Test 4 : an empty file is accepted ===
+PASS: an empty file round-trips
+
+=== Test 5 : two clients are served at the same time ===
+PASS: both concurrent clients got their data back (2 of 2)
+
+=== Test 6 : a bad key is rejected with opcode 3 ===
+PASS: the server answered with an error message
+PASS: the error message is not empty ('the key must be an integer')
+
+=== Test 7 : the temp files are removed after the error too ===
+PASS: no *.dat left in server_storage (0 found)
+
+============================================
+  Summary: PASS=13 FAIL=0
+  Student: HoangKimVinh - 20235876
+============================================

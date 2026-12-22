@@ -1,0 +1,8 @@
+# Sample input file for HW6 encryption testing
+Hello World!
+This is a test file for Caesar cipher encryption.
+The quick brown fox jumps over the lazy dog.
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+1234567890
+!@#$%^&*()

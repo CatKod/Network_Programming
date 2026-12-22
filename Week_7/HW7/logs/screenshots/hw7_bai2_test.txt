@@ -1,0 +1,16 @@
+PASS: correct password logs the account in (got: 'OK welcome admin')
+PASS: a window cannot hold a second account (got: 'ERR 11 already signed in')
+PASS: the same account may be signed in from another window (got: 'OK welcome admin')
+PASS: LOGOUT is acknowledged (got: 'BYE admin')
+PASS: the window can log in again after LOGOUT (got: 'OK welcome user1')
+PASS: an unknown account is refused (got: 'ERR 12 account not found')
+PASS: a wrong password is refused (got: 'ERR 13 wrong password (attempt 1/3)')
+PASS: the attempt counter is reported (got: 'ERR 13 wrong password (attempt 1/3)')
+PASS: the second wrong password is refused (got: 'ERR 13 wrong password (attempt 2/3)')
+PASS: the second attempt is reported (got: 'ERR 13 wrong password (attempt 2/3)')
+PASS: the third wrong password locks the account (got: 'LOCKED lockme')
+PASS: a locked account refuses the right password too (got: 'LOCKED lockme')
+PASS: account.txt stores Status = 0 for the locked account (got: 'lockme secret 0')
+PASS: an unknown command is refused (got: 'ERR 15 unknown command')
+
+Bai 2: 14 passed, 0 failed
